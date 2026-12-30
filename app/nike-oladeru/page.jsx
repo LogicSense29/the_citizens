@@ -3,7 +3,7 @@ import React from 'react';
 import Image from "next/image";
 import Link from 'next/link';
 import { motion, AnimatePresence } from "framer-motion";
-import { BsInstagram, BsTwitter, BsFacebook, BsYoutube, BsSpotify, BsMusicNoteBeamed, BsArrowRight, BsQuote } from "react-icons/bs";
+import { BsInstagram, BsTwitter, BsFacebook, BsYoutube, BsMusicNoteBeamed, BsArrowRight, BsQuote } from "react-icons/bs";
 import { FiCalendar, FiUsers, FiPlay, FiLoader } from "react-icons/fi";
 import { getNikeVideos } from "@/lib/youtube-nike";
 
@@ -174,43 +174,6 @@ export default function NikeOladeruPage() {
 <p>Her life and ministry reflect a deep commitment to service, excellence, and advancing God’s Kingdom across both spiritual and professional spheres.</p>
                         </div>
                     </motion.div>
-                </div>
-            </div>
-        </section>
-
-        {/* Music Section - Spotify Integrated */}
-        <section className="py-24 bg-[#0F172A]/50">
-            <div className="container mx-auto px-4">
-                <div className="flex flex-col items-center text-center mb-16">
-                    <motion.div 
-                        initial="hidden"
-                        whileInView="visible"
-                        viewport={{ once: true }}
-                        variants={fadeInUp}
-                    >
-                        <div className="flex items-center justify-center gap-3 text-blue-400 mb-4">
-                            {/* <BsMusicNoteBeamed className="text-2xl" /> */}
-                            <span className="font-bold uppercase tracking-widest text-sm">Discography</span>
-                        </div>
-                        <h2 className="text-4xl md:text-6xl font-bold mb-6">Listen to <span className="text-blue-500">Her</span></h2>
-                        <p className="text-gray-400 max-w-xl mx-auto">
-                            Immerse yourself in spontaneous worship and latest releases. Available on all streaming platforms.
-                        </p>
-                    </motion.div>
-                </div>
-
-                <div className="max-w-4xl mx-auto shadow-2xl rounded-3xl overflow-hidden border border-white/10 relative group">
-                    <div className="absolute inset-0 bg-blue-600/5 group-hover:bg-blue-600/10 transition-colors pointer-events-none" />
-                    <iframe
-                        src='https://open.spotify.com/embed/artist/0blRm7CgmB26Fv6zZg6A0F?utm_source=generator'
-                        width='100%'
-                        height='380'
-                        frameBorder='0'
-                        allowtransparency='true'
-                        allow='autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture'
-                        loading='lazy'
-                        className="relative z-10"
-                    />
                 </div>
             </div>
         </section>
