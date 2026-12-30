@@ -241,7 +241,7 @@ export default function WorshipPage() {
                 5-Hour Prayer Vigil
               </h2>
               <p className='text-slate-600 text-lg sm:text-xl leading-relaxed mb-10 max-w-lg'>
-                Join our powerhouse monthly vigil. A dedicated time of intense prayer, deep worship, and spiritual breakthrough.
+                Join our monthly vigil. A dedicated time of intense prayer and deep worship, with speakers and other guests.
               </p>
 
               <div className="flex flex-col sm:grid sm:grid-cols-2 gap-8 mb-10 bg-slate-50 p-6 rounded-2xl">
@@ -251,7 +251,7 @@ export default function WorshipPage() {
                  </div>
                  <div className="flex flex-col gap-1">
                     <span className="text-slate-400 text-xs font-bold uppercase">Time</span>
-                    <p className="text-[#0F172A] font-bold text-lg">10:00 PM - 3:00 AM</p>
+                    <p className="text-[#0F172A] font-bold text-lg">10:00 PM - 3:00 AM EST</p>
                  </div>
                  <div className="flex flex-col gap-1 sm:col-span-2 border-t border-slate-200 pt-4">
                     <span className="text-slate-400 text-xs font-bold uppercase">Options</span>

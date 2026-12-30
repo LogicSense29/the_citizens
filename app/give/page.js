@@ -47,7 +47,8 @@ function GivePageContent() {
             TITHES, OFFERINGS &amp; OTHER INITIATIVES
           </h1>
           <p className='text-gray-600 text-lg max-w-2xl mx-auto mt-4'>
-            &ldquo;Each of you should give what you have decided in your heart to give, not reluctantly or under compulsion, for God loves a cheerful giver.&rdquo; — 2 Corinthians 9:7
+            &ldquo;Each of you should give what you have decided in your heart to give, not reluctantly or under compulsion, for God loves a cheerful giver.&rdquo;
+            <span className='block whitespace-nowrap mt-2'>— 2 Corinthians 9:7</span>
           </p>
           {/* icons and details flexbox and button  */}
           <div className=''>

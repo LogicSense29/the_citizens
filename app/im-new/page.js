@@ -5,13 +5,6 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { Button } from "@/components/ui/button";
-import {
-  Tooltip,
-  TooltipContent,
-  TooltipProvider,
-  TooltipTrigger,
-} from "@/components/ui/tooltip";
 import React from "react";
 
 function ImNewPageContent() {
@@ -198,118 +191,6 @@ Following the Tribulation, He shall return to earth as King of kings, and Lord o
             <p className='text-white text-base sm:text-2xl max-w-xl text-start mt-4 sm:mt-6'>
               Everything you need to know about The Citizens Place Church
             </p>
-            <div className='mt-6 max-w-xl flex flex-wrap justify-between'>
-              {/* item  */}
-              <div className='flex gap-6 mb-4'>
-                <div className=''>
-                  <TooltipProvider delayDuration={100}>
-                    <Tooltip>
-                      <TooltipTrigger asChild>
-                        <Button variant='outline' className='w-full'>
-                          Location
-                        </Button>
-                      </TooltipTrigger>
-                      <TooltipContent>
-                        <p>4420 Connecticut Avenue NW, Washington, DC 20008</p>
-                      </TooltipContent>
-                    </Tooltip>
-                  </TooltipProvider>
-                </div>
-                <div className=''>
-                  <TooltipProvider delayDuration={100}>
-                    <Tooltip>
-                      <TooltipTrigger asChild>
-                        <Button variant='outline' className='w-full'>
-                          Holy Communion
-                        </Button>
-                      </TooltipTrigger>
-                      <TooltipContent>
-                        <p>We hold Holy Communion service every last Sunday of the month.</p>
-                      </TooltipContent>
-                    </Tooltip>
-                  </TooltipProvider>
-                </div>
-              </div>
-              {/* item  */}
-              <div className='flex gap-6 mb-4'>
-                <div className=''>
-                  <TooltipProvider delayDuration={100}>
-                    <Tooltip>
-                      <TooltipTrigger asChild>
-                        <Button variant='outline' className='w-full'>
-                          Water Baptism
-                        </Button>
-                      </TooltipTrigger>
-                      <TooltipContent>
-                        <p>Water baptism by immersion is for all believers as a symbol of new life in Christ.</p>
-                      </TooltipContent>
-                    </Tooltip>
-                  </TooltipProvider>
-                </div>
-                <div className=''>
-                  <TooltipProvider delayDuration={100}>
-                    <Tooltip>
-                      <TooltipTrigger asChild>
-                        <Button variant='outline' className='w-full'>
-                          Dress Code
-                        </Button>
-                      </TooltipTrigger>
-                      <TooltipContent>
-                        <p>Wear whatever makes you comfortable — we just want to meet you!</p>
-                      </TooltipContent>
-                    </Tooltip>
-                  </TooltipProvider>
-                </div>
-              </div>
-              {/* item  */}
-              <div className='flex gap-12 mb-4'>
-                <div className=''>
-                  <TooltipProvider delayDuration={100}>
-                    <Tooltip>
-                      <TooltipTrigger asChild>
-                        <Button variant='outline' className='w-full'>
-                          Members
-                        </Button>
-                      </TooltipTrigger>
-                      <TooltipContent>
-                        <p>Membership classes are available for those who want to go deeper.</p>
-                      </TooltipContent>
-                    </Tooltip>
-                  </TooltipProvider>
-                </div>
-                <div className=''>
-                  <TooltipProvider delayDuration={100}>
-                    <Tooltip>
-                      <TooltipTrigger asChild>
-                        <Button variant='outline' className='w-full'>
-                          Songs & Music
-                        </Button>
-                      </TooltipTrigger>
-                      <TooltipContent>
-                        <p>Listen to Pastor Nike Oladeru&apos;s music on all streaming platforms.</p>
-                      </TooltipContent>
-                    </Tooltip>
-                  </TooltipProvider>
-                </div>
-              </div>
-              {/* item  */}
-              <div className='flex gap-12'>
-                <div className=''>
-                  <TooltipProvider delayDuration={100}>
-                    <Tooltip>
-                      <TooltipTrigger asChild>
-                        <Button variant='outline' className='w-full'>
-                          Baby Dedication
-                        </Button>
-                      </TooltipTrigger>
-                      <TooltipContent>
-                        <p>Contact us to schedule a baby dedication with our pastoral team.</p>
-                      </TooltipContent>
-                    </Tooltip>
-                  </TooltipProvider>
-                </div>
-              </div>
-            </div>
           </div>
           <Accordion
             type='single'
