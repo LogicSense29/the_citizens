@@ -16,7 +16,7 @@ function GivePageContent() {
         }}>
         {/* Hero Content */}
         <div className='container mx-auto min-h-screen relative z-20 flex flex-col items-center justify-center w-full pt-[180px] pb-8 px-4 sm:px-6'>
-          <h1 className='leading-none text-4xl sm:text-6xl md:text-7xl text-white font-semibold mb-4 text-center max-w-4xl'>
+          <h1 className='text-white mb-4 text-center max-w-4xl font-black leading-[0.95] text-[clamp(2.8rem,6vw,5rem)]'>
             Become a Kingdom Partner
           </h1>
           <p className='text-base sm:text-lg text-white mb-6 text-center max-w-2xl'>
@@ -27,11 +27,11 @@ function GivePageContent() {
           {/* hero buttons or actions */}
           <div className='flex flex-col sm:flex-row justify-center gap-4 sm:gap-8 w-full'>
             <button className='w-full sm:w-auto px-6 py-4 sm:py-5 bg-[#006CFF] flex items-center justify-center gap-2 rounded-md'>
-              <p className='text-base sm:text-xl'>View Projects</p>
+              <p className='text-base font-bold'>View Projects</p>
               <BsArrowRight className='text-white text-2xl sm:text-3xl' />
             </button>
             <button className='w-full sm:w-auto px-6 py-4 sm:py-5 bg-[#0E0E0E] flex items-center justify-center gap-2 rounded-md'>
-              <p className='text-base sm:text-xl'>Give to Mission</p>
+              <p className='text-base font-bold'>Give to Mission</p>
             </button>
           </div>
         </div>
@@ -43,7 +43,7 @@ function GivePageContent() {
           backgroundImage: "url('/give-section-bg.png')",
         }}>
         <div className='container text-center w-full h-auto py-8 sm:py-12 pb-8 px-4'>
-          <h1 className=' text-4xl font-bold'>
+          <h1 className='font-black leading-none text-[clamp(2rem,4vw,3.5rem)]'>
             TITHES, OFFERINGS &amp; OTHER INITIATIVES
           </h1>
           <p className='text-gray-600 text-lg max-w-2xl mx-auto mt-4'>
@@ -86,7 +86,7 @@ function GivePageContent() {
             </div>
           </div>
           <a href='/contact' className='sm:w-auto px-6 py-4 sm:py-5 bg-[#006CFF] flex items-center justify-center gap-2 rounded-md text-center mx-auto mt-6 w-fit'>
-            <p className='text-base sm:text-xl text-white'>Contact Us</p>
+            <p className='text-base font-bold text-white'>Contact Us</p>
           </a>
         </div>
       </div>

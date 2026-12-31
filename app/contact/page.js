@@ -77,7 +77,7 @@ function ContactPageContent() {
             </motion.span> */}
             <motion.h1 
               variants={fadeInUp}
-              className="text-5xl md:text-8xl font-black mb-6 leading-tight"
+              className="mb-6 font-black leading-[0.95] text-[clamp(2.8rem,6vw,5rem)]"
             >
               Let's Start a <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Conversation.</span>
@@ -109,7 +109,7 @@ function ContactPageContent() {
                 icon={<FiPhone className="text-blue-500" />}
                 title="Call Us"
                 detail="+1 (202) 652-5667"
-                sub="Mon-Fri, 9am - 5pm"
+                sub="Available 24 hours"
               />
               {/* <ContactInfoCard 
                 icon={<FiMail className="text-cyan-400" />}
@@ -126,7 +126,7 @@ function ContactPageContent() {
               <ContactInfoCard 
                 icon={<FiClock className="text-blue-500" />}
                 title="Service Times"
-                detail="Sundays: 6:00 PM EST"
+                detail="Sundays: 2:30 PM EST"
                 sub="Tuesdays: 9:00 PM EST | 3rd Fridays: 10:00 PM EST"
               />
             </motion.div>

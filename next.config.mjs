@@ -1,6 +1,10 @@
 /** @type {import('next').NextConfig} */
 // const nextConfig = {};
 const nextConfig = {
+  // About is hidden until the pastor bios are ready
+  async redirects() {
+    return [{ source: "/about", destination: "/", permanent: false }];
+  },
   images: {
     remotePatterns: [
       {

@@ -13,7 +13,7 @@ function ImNewPageContent() {
       <div className='w-full bg-[#0a0d11] pt-[180px] min-h-screen'>
         {/* Conviction Section */}
         <div className='container w-full h-auto py-8 sm:py-12 pb-8 px-4'>
-          <h2 className='text-accent text-2xl sm:text-4xl font-bold text-center'>
+          <h2 className='text-accent text-center font-black leading-none text-[clamp(2rem,4vw,3.5rem)]'>
             What we Believe
           </h2>
           <p className='text-white text-base sm:text-2xl max-w-3xl mx-auto text-center mt-4 sm:mt-6'>
@@ -26,7 +26,7 @@ function ImNewPageContent() {
             className='w-full mt-3'
             defaultValue='item-1'>
             <AccordionItem value='item-1'>
-              <AccordionTrigger className=' text-2xl'>
+              <AccordionTrigger className=' text-2xl font-bold'>
                 The Bible
               </AccordionTrigger>
               <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -36,7 +36,7 @@ The Bible is the inspired Word of God, the product of holy men of old who spoke 
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value='item-2'>
-              <AccordionTrigger className=' text-2xl'>
+              <AccordionTrigger className=' text-2xl font-bold'>
                The External Life and the New Birth
               </AccordionTrigger>
               <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -46,7 +46,7 @@ Man’s first step toward salvation is godly sorrow that worketh repentance. The
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value='item-3'>
-              <AccordionTrigger className=' text-2xl'>
+              <AccordionTrigger className=' text-2xl font-bold'>
                 Jesus will Return 
               </AccordionTrigger>
               <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -56,7 +56,7 @@ Following the Tribulation, He shall return to earth as King of kings, and Lord o
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value='item-4'>
-              <AccordionTrigger className=' text-2xl'>
+              <AccordionTrigger className=' text-2xl font-bold'>
                 Baptism in the Holy Spirit
               </AccordionTrigger>
               <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -66,7 +66,7 @@ Following the Tribulation, He shall return to earth as King of kings, and Lord o
               </AccordionContent>
             </AccordionItem>
                <AccordionItem value='item-5'>
-                     <AccordionTrigger className=' text-2xl'>
+                     <AccordionTrigger className=' text-2xl font-bold'>
                        Water Baptism
                      </AccordionTrigger>
                      <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -76,7 +76,7 @@ Following the Tribulation, He shall return to earth as King of kings, and Lord o
                      </AccordionContent>
                    </AccordionItem>
                    <AccordionItem value='item-6'>
-                     <AccordionTrigger className=' text-2xl'>
+                     <AccordionTrigger className=' text-2xl font-bold'>
                        The Godhead
                      </AccordionTrigger>
                      <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -86,7 +86,7 @@ Following the Tribulation, He shall return to earth as King of kings, and Lord o
                      </AccordionContent>
                    </AccordionItem>
                    <AccordionItem value='item-7'>
-                     <AccordionTrigger className=' text-2xl'>
+                     <AccordionTrigger className=' text-2xl font-bold'>
                        Man, His Fall, and Redemption
                      </AccordionTrigger>
                      <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -96,7 +96,7 @@ Following the Tribulation, He shall return to earth as King of kings, and Lord o
                      </AccordionContent>
                    </AccordionItem>
                    <AccordionItem value='item-8'>
-                     <AccordionTrigger className=' text-2xl'>
+                     <AccordionTrigger className=' text-2xl font-bold'>
                        Resurrection of the Just
                      </AccordionTrigger>
                      <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -106,7 +106,7 @@ Following the Tribulation, He shall return to earth as King of kings, and Lord o
                      </AccordionContent>
                    </AccordionItem>
                    <AccordionItem value='item-9'>
-                     <AccordionTrigger className=' text-2xl'>
+                     <AccordionTrigger className=' text-2xl font-bold'>
                        The Second Coming of Jesus
                      </AccordionTrigger>
                      <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -116,7 +116,7 @@ Following the Tribulation, He shall return to earth as King of kings, and Lord o
                      </AccordionContent>
                    </AccordionItem>
                    <AccordionItem value='item-10'>
-                     <AccordionTrigger className=' text-2xl'>
+                     <AccordionTrigger className=' text-2xl font-bold'>
                  Hell and Eternal Retribution
                      </AccordionTrigger>
                      <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -126,7 +126,7 @@ Following the Tribulation, He shall return to earth as King of kings, and Lord o
                      </AccordionContent>
                    </AccordionItem>
                     <AccordionItem value='item-11'>
-                     <AccordionTrigger className=' text-2xl'>
+                     <AccordionTrigger className=' text-2xl font-bold'>
                 Sanctification
                      </AccordionTrigger>
                      <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -136,7 +136,7 @@ Following the Tribulation, He shall return to earth as King of kings, and Lord o
                      </AccordionContent>
                    </AccordionItem>
                     <AccordionItem value='item-12'>
-                     <AccordionTrigger className=' text-2xl'>
+                     <AccordionTrigger className=' text-2xl font-bold'>
                 Divine Healing
                      </AccordionTrigger>
                      <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -151,7 +151,7 @@ Following the Tribulation, He shall return to earth as King of kings, and Lord o
       {/* Salvation Prayer Section */}
       <div className='w-full text-black'>
         <div className='container text-center w-full h-auto py-8 sm:py-12 mb-8 px-4'>
-          <h1 className='text-black text-4xl font-bold'>Salvation Prayer</h1>
+          <h1 className='text-black font-black leading-none text-[clamp(2rem,4vw,3.5rem)]'>Salvation Prayer</h1>
           <p className='font-semibold'>
             Have you ever made Jesus the Lord and Savior of your life?
           </p>
@@ -185,7 +185,7 @@ Following the Tribulation, He shall return to earth as King of kings, and Lord o
       <div className=' bg-[#0a0d11] pb-8'>
         <div className='container w-full h-auto py-8 sm:py-12 px-4 flex-col gap-12 items-center justify-center min-h-screen'>
           <div className=' flex-1'>
-            <h2 className='text-white text-start text-6xl sm:text-4xl font-bold'>
+            <h2 className='text-white text-start font-black leading-none text-[clamp(2rem,4vw,3.5rem)]'>
               FAQs
             </h2>
             <p className='text-white text-base sm:text-2xl max-w-xl text-start mt-4 sm:mt-6'>
@@ -198,7 +198,7 @@ Following the Tribulation, He shall return to earth as King of kings, and Lord o
             className='w-full mt-3 flex-1'
             defaultValue='item-1'>
             <AccordionItem value='item-1'>
-              <AccordionTrigger className=' text-2xl'>
+              <AccordionTrigger className=' text-2xl font-bold'>
                 What Should I Wear?
               </AccordionTrigger>
               <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -208,7 +208,7 @@ Following the Tribulation, He shall return to earth as King of kings, and Lord o
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value='item-2'>
-              <AccordionTrigger className=' text-2xl'>
+              <AccordionTrigger className=' text-2xl font-bold'>
                 What About Parking? 
               </AccordionTrigger>
               <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -218,7 +218,7 @@ Free street parking is available on Sundays. Also, we share the parking lot behi
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value='item-hc'>
-              <AccordionTrigger className=' text-2xl'>
+              <AccordionTrigger className=' text-2xl font-bold'>
                 Holy Communion
               </AccordionTrigger>
               <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -228,7 +228,7 @@ Free street parking is available on Sundays. Also, we share the parking lot behi
               </AccordionContent>
             </AccordionItem>
             {/* <AccordionItem value='item-3'>
-              <AccordionTrigger className=' text-2xl'>
+              <AccordionTrigger className=' text-2xl font-bold'>
                 Do we believe in Trinity?
               </AccordionTrigger>
               <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -246,7 +246,7 @@ Free street parking is available on Sundays. Also, we share the parking lot behi
             </AccordionItem> */}
             {/* The rest */}
             {/* <AccordionItem value='item-4'>
-              <AccordionTrigger className=' text-2xl'>
+              <AccordionTrigger className=' text-2xl font-bold'>
                 Do we believe in Trinity?
               </AccordionTrigger>
               <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -263,7 +263,7 @@ Free street parking is available on Sundays. Also, we share the parking lot behi
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value='item-5'>
-              <AccordionTrigger className=' text-2xl'>
+              <AccordionTrigger className=' text-2xl font-bold'>
                 Do we believe in Trinity?
               </AccordionTrigger>
               <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -280,7 +280,7 @@ Free street parking is available on Sundays. Also, we share the parking lot behi
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value='item-3'>
-              <AccordionTrigger className=' text-2xl'>
+              <AccordionTrigger className=' text-2xl font-bold'>
                 Do we believe in Trinity?
               </AccordionTrigger>
               <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -297,7 +297,7 @@ Free street parking is available on Sundays. Also, we share the parking lot behi
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value='item-3'>
-              <AccordionTrigger className=' text-2xl'>
+              <AccordionTrigger className=' text-2xl font-bold'>
                 Do we believe in Trinity?
               </AccordionTrigger>
               <AccordionContent className='flex flex-col gap-4 text-balance'>
@@ -314,7 +314,7 @@ Free street parking is available on Sundays. Also, we share the parking lot behi
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value='item-3'>
-              <AccordionTrigger className=' text-2xl'>
+              <AccordionTrigger className=' text-2xl font-bold'>
                 Do we believe in Trinity?
               </AccordionTrigger>
               <AccordionContent className='flex flex-col gap-4 text-balance'>

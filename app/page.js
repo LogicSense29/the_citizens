@@ -70,7 +70,7 @@ export default function Home() {
               className='flex items-center gap-5 mb-10 text-gray-400 sm:text-gray-500 text-xs font-bold uppercase tracking-widest'
             >
               <span className='block w-px h-8 bg-white/20 sm:bg-white/10' />
-              <span>Sundays &middot; 6:00 PM EST</span>
+              <span>Sundays &middot; 2:30 PM EST</span>
               <span className='block w-px h-8 bg-white/20 sm:bg-white/10' />
               <span className='hidden sm:block'>Washington, DC</span>
             </motion.div>
@@ -280,8 +280,8 @@ export default function Home() {
       {/* ── ATMOSPHERE STRIP ── */}
       <div className='relative w-full h-[55vh] overflow-hidden'>
         <Image
-          src='/sings-citizens.jpg'
-          alt='The Citizens Place Church community in worship'
+          src='/worship-hero-img.png'
+          alt='Hands raised in worship'
           fill
           className='object-cover object-center'
           priority={false}

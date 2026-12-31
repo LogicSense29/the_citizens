@@ -87,13 +87,12 @@ export default function WorshipPage() {
                     Experience Presence
                 </span> */}
           </motion.div>
-          <motion.h1 variants={fadeInUp} className='leading-[1.1] text-4xl sm:text-6xl md:text-7xl font-bold text-white mb-8 text-center max-w-5xl drop-shadow-2xl'>
+          <motion.h1 variants={fadeInUp} className='text-white mb-8 text-center max-w-5xl drop-shadow-2xl font-black leading-[0.95] text-[clamp(2.8rem,6vw,5rem)]'>
             More Than a Gathering, <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">A Divine Encounter</span>
           </motion.h1>
           <motion.p variants={fadeInUp} className="text-lg sm:text-xl text-blue-50/80 mb-10 text-center max-w-3xl leading-relaxed">
             At The Citizen’s Place, our worship services are profound encounters with God. 
-            Join us for a transformative journey in fellowship and worship.
           </motion.p>
 
           <motion.div variants={fadeInUp} className='flex flex-col sm:flex-row justify-center gap-6 w-full max-w-md'>
@@ -106,10 +105,10 @@ export default function WorshipPage() {
       </section>
 
       {/* Main Content Area */}
-      <div className="bg-white relative z-20 -mt-10 rounded-t-[40px] pt-20 pb-20 shadow-[0_-20px_50px_-20px_rgba(0,0,0,0.1)]">
+      <div className="bg-white relative z-20 -mt-10 rounded-t-[40px] shadow-[0_-20px_50px_-20px_rgba(0,0,0,0.1)]">
         
         {/* Sunday Service Feature */}
-        <div className='container mx-auto px-4 mb-32'>
+        <div className='container mx-auto px-6 sm:px-12 lg:px-20 py-12 sm:py-16'>
           <motion.div 
             initial="hidden"
             whileInView="visible"
@@ -117,22 +116,31 @@ export default function WorshipPage() {
             variants={fadeInUp}
             className='bg-slate-900 rounded-[32px] overflow-hidden relative'
           >
-            {/* Background Image with Overlay */}
-            <div 
-              className='absolute inset-0 bg-cover bg-center md:bg-right'
-              style={{ backgroundImage: "url('/worship-sec1-img.png')" }}
-            />
-            <div className='absolute inset-0 bg-gradient-to-r from-slate-900 via-slate-900/80 to-transparent z-10' />
+            {/* Gradient background */}
+            <div className='absolute inset-0 bg-gradient-to-br from-slate-900 via-[#00153D] to-[#006CFF]' />
 
-            <div className='relative z-20 flex flex-col justify-center gap-6 px-8 sm:px-16 py-16 sm:py-24 w-full lg:w-3/5'>
-              <div className="w-12 h-1 bg-blue-500 mb-2"></div>
-              <h2 className='text-white text-4xl sm:text-6xl font-bold leading-tight'>
+            {/* Image pane, split like the home hero, feathered into the gradient (desktop) */}
+            <div
+              className='hidden lg:block absolute right-0 top-0 bottom-0 w-[58%] overflow-hidden'
+              style={{ maskImage: "linear-gradient(to right, transparent, black 45%)", WebkitMaskImage: "linear-gradient(to right, transparent, black 45%)" }}
+            >
+              <Image src='/worship-sunday.jpg' alt='Raised hands during worship' fill sizes='50vw' className='object-cover object-right-bottom' />
+            </div>
+
+            {/* Mobile background */}
+            <div className='lg:hidden absolute inset-0'>
+              <Image src='/worship-sunday.jpg' alt='' fill sizes='100vw' className='object-cover object-right-bottom' />
+              <div className='absolute inset-0 bg-gradient-to-b from-black/80 via-black/60 to-[#0F172A]' />
+            </div>
+
+            <div className='relative z-20 flex flex-col justify-center gap-6 px-8 sm:px-16 py-16 sm:py-24 w-full lg:w-[52%]'>
+              <h2 className='text-white font-black leading-none text-[clamp(2rem,4vw,3.5rem)]'>
                 Sunday <br /> Service
               </h2>
               <div className="flex flex-col gap-1">
                 <span className="text-blue-400 text-sm font-bold uppercase tracking-widest">Time</span>
                 <p className='text-white text-4xl sm:text-6xl font-extrabold'>
-                  6:00 PM EST
+                  2:30 PM EST
                 </p>
               </div>
               <p className='text-slate-300 text-lg sm:text-xl max-w-md leading-relaxed mb-4'>
@@ -151,10 +159,10 @@ export default function WorshipPage() {
         </div>
 
         {/* Weekly & Vigil Services - Alternating Layout */}
-        <div className="container mx-auto px-4 space-y-32">
+        <div className="container mx-auto px-6 sm:px-12 lg:px-20">
           
           {/* Weekly Service */}
-          <div className='flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-20'>
+          <div className='flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-20 py-12 sm:py-16'>
             <motion.div 
                initial="hidden"
                whileInView="visible"
@@ -165,7 +173,7 @@ export default function WorshipPage() {
               <div className="inline-block bg-blue-50 text-blue-600 text-sm font-bold px-4 py-2 rounded-full mb-6 uppercase tracking-widest">
                  Tuesday Prayer School
               </div>
-              <h2 className='text-[#0F172A] text-4xl sm:text-5xl font-bold mb-6'>
+              <h2 className='text-[#0F172A] mb-6 font-black leading-none text-[clamp(2rem,4vw,3.5rem)]'>
                 Weekly Prayer <span className="text-blue-600">&</span> Word
               </h2>
               <p className='text-slate-600 text-lg sm:text-xl leading-relaxed mb-10 max-w-lg'>
@@ -207,7 +215,7 @@ export default function WorshipPage() {
           </div>
 
           {/* Vigil Service */}
-          <div className='flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-20'>
+          <div className='flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-20 py-12 sm:py-16'>
             <motion.div 
                initial={{ opacity: 0, scale: 0.95 }}
                whileInView={{ opacity: 1, scale: 1 }}
@@ -237,7 +245,7 @@ export default function WorshipPage() {
               <div className="inline-block bg-blue-50 text-blue-600 text-sm font-bold px-4 py-2 rounded-full mb-6 uppercase tracking-widest">
                  Monthly Encounter
               </div>
-              <h2 className='text-[#0F172A] text-4xl sm:text-5xl font-bold mb-6 leading-tight'>
+              <h2 className='text-[#0F172A] mb-6 font-black leading-none text-[clamp(2rem,4vw,3.5rem)]'>
                 5-Hour Prayer Vigil
               </h2>
               <p className='text-slate-600 text-lg sm:text-xl leading-relaxed mb-10 max-w-lg'>
