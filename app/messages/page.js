@@ -140,7 +140,7 @@ export default function MessagesPage() {
           variants={fadeInUp}
           className='mb-12 text-center max-w-3xl mx-auto'
         >
-          <h1 className='text-4xl sm:text-6xl font-extrabold text-[#0F172A] mb-4 tracking-tight'>
+          <h1 className='text-[#0F172A] mb-4 font-black leading-[0.95] text-[clamp(2.8rem,6vw,5rem)]'>
             Our <span>Messages</span>
           </h1>
           <p className='text-lg text-slate-600'>
@@ -203,7 +203,7 @@ export default function MessagesPage() {
                           <FiLayers />
                           <span className="text-sm uppercase tracking-widest">{featuredMessage.series}</span>
                       </div>
-                      <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-4 leading-tight">
+                      <h2 className="text-slate-900 mb-4 font-black leading-none text-[clamp(2rem,4vw,3.5rem)]">
                           {featuredMessage.title}
                       </h2>
                       <div className="flex flex-col gap-2 mb-8 text-slate-500">
@@ -380,7 +380,7 @@ export default function MessagesPage() {
                     variants={stagger}
                 >
                     <div className="flex items-center gap-4 mb-8">
-                        <h2 className='text-xl sm:text-2xl font-bold text-slate-800 whitespace-nowrap uppercase tracking-wide'>
+                        <h2 className='text-xl sm:text-2xl font-black text-slate-800 whitespace-nowrap uppercase tracking-wide'>
                             {groupKey}
                         </h2>
                         <div className='h-px bg-slate-200 w-full' />

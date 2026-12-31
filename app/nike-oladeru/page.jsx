@@ -98,7 +98,7 @@ export default function NikeOladeruPage() {
                             <span className="text-blue-400 text-xs font-bold uppercase tracking-widest">Co-Lead Pastor</span>
                         </motion.div>
                         
-                        <motion.h1 variants={fadeInUp} className="text-5xl md:text-8xl font-black mb-6 leading-tight">
+                        <motion.h1 variants={fadeInUp} className="mb-6 font-black leading-[0.95] text-[clamp(2.8rem,6vw,5rem)]">
                             Nike <br />
                             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Oladeru</span>
                         </motion.h1>
@@ -153,7 +153,7 @@ export default function NikeOladeruPage() {
                     >
                         <BsQuote className="absolute top-10 right-10 text-6xl text-blue-600/20" />
                         
-                        <h2 className="text-3xl md:text-5xl font-bold mb-10 border-l-4 border-blue-600 pl-6">
+                        <h2 className="mb-10 border-l-4 border-blue-600 pl-6 font-black leading-none text-[clamp(2rem,4vw,3.5rem)]">
                             The Heartbeat of <br /> her Ministry
                         </h2>
                         
@@ -189,9 +189,9 @@ export default function NikeOladeruPage() {
                         variants={fadeInUp}
                     >
                         <div className="flex items-center justify-center gap-3 text-blue-400 mb-4">
-                            <span className="font-bold uppercase tracking-widest text-sm">Teachings</span>
+                            <span className="text-xs font-black uppercase tracking-[0.25em]">Teachings</span>
                         </div>
-                        <h2 className="text-4xl md:text-6xl font-bold mb-6">Latest <span className="text-blue-500">Messages</span></h2>
+                        <h2 className="mb-6 font-black leading-none text-[clamp(2rem,4vw,3.5rem)]">Latest <span className="text-blue-500">Messages</span></h2>
                         <p className="text-gray-400 max-w-xl mx-auto">
                             Explore powerful insights and biblical teachings that transform lives.
                         </p>
@@ -276,7 +276,7 @@ export default function NikeOladeruPage() {
             <div className="container mx-auto px-4">
                 <div className="flex justify-between items-end sm:mb-12">
                     <div className="space-y-2">
-                        <h2 className="text-3xl md:text-5xl font-bold">Gallery</h2>
+                        <h2 className="font-black leading-none text-[clamp(2rem,4vw,3.5rem)]">Gallery</h2>
                         <p className="text-gray-500">Moments captured <br className='sm:hidden'/> in ministry</p>
                     </div>
                     <Link href="#top" className="text-blue-500 flex items-center gap-2 hover:gap-4 transition-all">

@@ -10,7 +10,6 @@ const navLinks = [
   { href: "/messages", label: "Messages" },
   { href: "/im-new", label: "I'm New" },
   { href: "/give", label: "Give" },
-  { href: "/about", label: "About" },
   { href: "/contact", label: "Contact Us" },
 ];
 
@@ -96,7 +95,7 @@ export default function Footer() {
                 </span>
               </div>
               <div className="text-white/50 text-sm leading-relaxed pl-8">
-                <p>Sundays · 6:00 PM EST</p>
+                <p>Sundays · 2:30 PM EST</p>
                 <p>Tuesdays · 9:00 PM EST</p>
                 <p>3rd Fridays · 10:00 PM EST</p>
               </div>

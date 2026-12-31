@@ -10,7 +10,7 @@ function About() {
         <Image src='/about-gradient.svg' alt='Gradient' width={1000} height={1000} className="w-full h-full object-cover" />
       </div>
       <div className='relative container flex flex-col justify-center pt-[180px] pb-20 '>
-        <h2 className='text-accent text-center text-2xl sm:text-4xl font-bold mb-8'>
+        <h2 className='text-accent text-center mb-8 font-black leading-none text-[clamp(2rem,4vw,3.5rem)]'>
           About Yinka Oladeru
         </h2>
         <div className='flex flex-col lg:flex-row justify-center gap-12 lg:gap-8 h-auto'>
@@ -43,11 +43,11 @@ function About() {
 
             <div className='w-full flex justify-center gap-4'>
               <Link href='/messages' className='w-full px-6 py-4 sm:py-5 flex items-center justify-center gap-2 rounded border border-white'>
-                <p className='text-base sm:text-xl'>Message</p>
+                <p className='text-base font-bold'>Message</p>
               </Link>
 
               <Link href='/yinka-oladeru' className='w-full px-6 py-4 sm:py-5 flex items-center justify-center gap-2 rounded-md border border-white'>
-                <p className='text-base sm:text-xl'>Full Profile</p>
+                <p className='text-base font-bold'>Full Profile</p>
               </Link>
             </div>
           </div>
@@ -57,7 +57,7 @@ function About() {
       {/* the wife */}
       <div className='bg-white'>
         <div className='relative container flex flex-col justify-center py-20 bg-white text-[#0A0D11]'>
-          <h2 className='text-[#0A0D11] text-center text-2xl sm:text-4xl font-bold mb-8'>
+          <h2 className='text-[#0A0D11] text-center mb-8 font-black leading-none text-[clamp(2rem,4vw,3.5rem)]'>
             About Nike Oladeru
           </h2>
           <div className='flex flex-col lg:flex-row justify-center gap-12 lg:gap-8 h-auto'>
@@ -91,13 +91,13 @@ function About() {
 
               <div className='w-full flex justify-center gap-4'>
                 <Link href='/messages' className='w-full px-6 py-4 sm:py-5 flex items-center justify-center gap-2 rounded-md border border-[#0A0D11]'>
-                  <p className='text-base sm:text-xl'>Books</p>
+                  <p className='text-base font-bold'>Books</p>
                 </Link>
 
                 <Link 
                   href="/nike-oladeru"
                   className='w-full px-6 py-4 sm:py-5 flex items-center justify-center gap-2 rounded-md border border-[#0A0D11] hover:bg-[#0A0D11] hover:text-white transition-all'>
-                  <p className='text-base sm:text-xl'>Full Profile</p>
+                  <p className='text-base font-bold'>Full Profile</p>
                 </Link>
               </div>
             </div>

@@ -1,6 +1,7 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import MobileNav from "./MobileNav";
 import Nav from "./Nav";
 import { useEffect, useState } from "react";
@@ -8,6 +9,8 @@ import { BsArrowRight } from "react-icons/bs";
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
+  // Messages has a light background, so the white menu needs the dark bar from the start
+  const lightPage = usePathname() === "/messages";
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
@@ -18,7 +21,7 @@ export default function Header() {
   return (
     <header
       className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 border-none ${
-        scrolled
+        scrolled || lightPage
           ? "py-4 bg-[#0A0D11]/90 backdrop-blur-xl"
           : "py-7 bg-transparent border-b border-transparent"
       }`}
